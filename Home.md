@@ -1,7 +1,7 @@
 ```
 Author: ShivamBhadani
-Branch: hello-world-homework
-Commit: 09328da7524c18f1a25917cb25101da377409456
+Branch: fortune_teller
+Commit: 1ae6b56d569e1598ec55133f0769cf5ffbaf5775
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,5 +10,59 @@ Commit: 09328da7524c18f1a25917cb25101da377409456
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
+| Homework 2 | Fortune teller | Build binary | ✅ |
+|  |  | Fortune telling checks out for you in spring | ❌ |
+
+# Encountered errors
+
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
+
+
+**`Status code`** 13
+
+**`Input`**
+```
+echo You spring fearless clever | ./fortune_teller
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,7 +1,9 @@
+
+ Welcome to the fortune teller program!
+-Please enter your name: Please enter the time of year when you were born:
++Please enter your name:
++Please enter the time of year when you were born:
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
+-Here is your description: 
++
++Here is your description:
+ You, the clever STL guru that eats UB for breakfast
+
+```
+
+**`stdout`**
+```
+Welcome to the fortune teller program!
+Please enter your name: Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+Here is your description: 
+You, the clever STL guru that eats UB for breakfast
+
+```
+
+
+--------
+
+</details>
+
 --------
 With ❤️ from Homework Bot 🤖
